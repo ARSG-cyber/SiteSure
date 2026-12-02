@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #F6F6F2;
+    color: #252824;
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+  }
+
+  * {
+    border-color: #E8E8E2;
+  }
+}
+
+@layer components {
+  .ss-card {
+    @apply bg-white border border-[#E8E8E2] rounded-lg;
+  }
+
+  .ss-input {
+    @apply w-full rounded-md border border-[#E8E8E2] bg-white px-3 py-2 text-sm text-[#252824] placeholder:text-[#777B73] focus:border-[#D97745] focus:outline-none focus:ring-1 focus:ring-[#D97745] transition-colors;
+  }
+
+  .ss-label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-[#777B73] mb-1.5;
+  }
+}
